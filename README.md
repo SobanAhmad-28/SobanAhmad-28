@@ -16,7 +16,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/soban-ahmad-w/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://soban-portfolio-seven.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="mailto:SobanAhmad-W@outlook.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=workwithsoban@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
@@ -86,4 +86,4 @@
 
 ---
 
-📫 Reach me at [workwithsoban@gmail.com ](mailto:workwithsoban@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/soban-ahmad-w/).
+📫 Reach me at [workwithsoban@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=workwithsoban@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/soban-ahmad-w/).
