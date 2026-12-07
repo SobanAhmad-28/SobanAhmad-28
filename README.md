@@ -4,7 +4,7 @@
 
 # Hi, I'm Soban Ahmad
 
-**B.Tech CSE (AI/ML) '28 · Bhopal, India · Python · SQL · Scikit-learn**
+**B.Tech CSE (AI/ML) · Bhopal, India · Python · SQL · Scikit-learn**
 
 - 🎓 2nd-year B.Tech CSE (AI/ML), Bhabha University, Bhopal — graduating 2029
 - 🔭 Currently: ML Intern at Saiket (30 Nov – 30 Dec 2026), rebuilding the Customer Churn model by hand
