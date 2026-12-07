@@ -86,4 +86,4 @@
 
 ---
 
-📫 Reach me at [SobanAhmad-W@outlook.com](mailto:SobanAhmad-W@outlook.com) or on [LinkedIn](https://www.linkedin.com/in/soban-ahmad-w/).
+📫 Reach me at [workwithsoban@gmail.com ](mailto:workwithsoban@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/soban-ahmad-w/).
