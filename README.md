@@ -45,17 +45,32 @@
 
 | Project | What it does — and the result | Stack |
 |---|---|---|
-| [Credit-Wise Loan Approval](https://github.com/SobanAhmad-28/Credit-Wise-Loan-Approval) | Loan-approval classifier, tuned Random Forest — F1 93.65%, ROC-AUC 98.21%, accuracy 95.79% | Python, scikit-learn, Pandas |
-| [Olist E-commerce SQL Analysis](https://github.com/SobanAhmad-28/Olist-Ecommerce-Sql-Analysis) | SQL analysis on 112,650 order items — health_beauty top category, average review 4.09/5, 57.78% 5-star reviews | SQL, MySQL, Pandas |
+| [Credit-Wise Loan Approval](https://github.com/SobanAhmad-28/Credit-Wise-Loan-Approval) | Loan-approval classifier, tuned Random Forest — F1 93.65%, ROC-AUC 98.21%, accuracy 95.79%; DTI ratio was the most influential feature | Python, scikit-learn, Pandas |
+| [Olist E-commerce SQL Analysis](https://github.com/SobanAhmad-28/Olist-Ecommerce-Sql-Analysis) | SQL analysis on 112,650 order items — health_beauty top category, Nov 2017 highest monthly sales, average review 4.09/5 | SQL, MySQL, Pandas |
 | Customer Churn Prediction — Saiket (in progress) | Churn prediction on Telco data, 7,043 rows — initial pipeline: Gradient Boosting 79.7% accuracy, ROC-AUC 0.845; rebuilding by hand, final scores after rebuild | Python, scikit-learn, Pandas |
+
+---
+
+### ✨ Highlights
+
+- ML Intern at Saiket, Nov–Dec 2026 — Customer Churn Prediction
+- Completed Tata iQ Forage, Oct 2026
 
 ---
 
 ### 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=SobanAhmad-28&show_icons=true&theme=tokyonight&hide_border=true" alt="Soban's GitHub stats" height="150" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=SobanAhmad-28&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" alt="Top languages" height="150" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=SobanAhmad-28&show_icons=true&theme=tokyonight&hide_border=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=SobanAhmad-28&show_icons=true&theme=default&hide_border=true" />
+    <img src="https://github-stats-extended.vercel.app/api?username=SobanAhmad-28&show_icons=true&theme=tokyonight&hide_border=true" alt="Soban's GitHub stats" height="150" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=SobanAhmad-28&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&hide=Jupyter%20Notebook" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=SobanAhmad-28&layout=compact&langs_count=6&theme=default&hide_border=true&hide=Jupyter%20Notebook" />
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=SobanAhmad-28&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&hide=Jupyter%20Notebook" alt="Top languages" height="150" />
+  </picture>
 </p>
 
 ---
