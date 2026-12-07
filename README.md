@@ -75,12 +75,15 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=SobanAhmad-28&show_icons=true&theme=tokyonight&hide_border=true" />
     <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=SobanAhmad-28&show_icons=true&theme=default&hide_border=true" />
-    <img src="https://github-stats-extended.vercel.app/api?username=SobanAhmad-28&show_icons=true&theme=tokyonight&hide_border=true" alt="Soban's GitHub stats" height="150" />
+    <img src="https://github-stats-extended.vercel.app/api?username=SobanAhmad-28&show_icons=true&theme=tokyonight&hide_border=true" alt="Soban's GitHub stats" height="180" />
   </picture>
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=SobanAhmad-28&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&hide=Jupyter%20Notebook" />
     <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=SobanAhmad-28&layout=compact&langs_count=6&theme=default&hide_border=true&hide=Jupyter%20Notebook" />
-    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=SobanAhmad-28&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&hide=Jupyter%20Notebook" alt="Top languages" height="150" />
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=SobanAhmad-28&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&hide=Jupyter%20Notebook" alt="Top languages" height="180" />
   </picture>
 </p>
 
