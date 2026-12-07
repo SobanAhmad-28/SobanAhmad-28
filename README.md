@@ -1,23 +1,39 @@
-# Hey there, I'm Soban Ahmad.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Hi%2C+I%27m+Soban+Ahmad;AI%2FML+Student+%7C+Python+%7C+SQL+%7C+scikit-learn;Building+end-to-end+ML+projects" alt="Typing intro" />
+</p>
 
-I am a **Computer Science Engineering student** based in Bhopal, India, specializing in **AI/ML** and **Data Science**.
+# Hi, I'm Soban Ahmad
 
-I focus on learning through hands-on implementation — writing clean, modular Python pipelines, exploring real-world datasets with SQL & Pandas, and building practical machine learning models.
+**B.Tech CSE (AI/ML) '28 · Bhopal, India · Python · SQL · Scikit-learn**
 
-🌐 **Portfolio:** [soban-portfolio-seven.vercel.app](https://soban-portfolio-seven.vercel.app/)  
-📫 **Connect:** [LinkedIn](https://www.linkedin.com/in/soban-ahmad-162437338/) • [Email](mailto:SobanAhmad-W@outlook.com)
+- 🎓 2nd-year B.Tech CSE (AI/ML), Bhabha University, Bhopal — graduating 2029
+- 🔭 Currently: ML Intern at Saiket (30 Nov – 30 Dec 2026), rebuilding the Customer Churn model by hand
+- 🌱 Learning: Gradient Boosting, model evaluation and cross-validation
+- 🎯 Open to ML / Data internships
+- 📖 Learning in public: [Ai_Ml_Learning](https://github.com/SobanAhmad-28/Ai_Ml_Learning)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/soban-ahmad-w/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white)](https://soban-portfolio-seven.vercel.app/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:SobanAhmad-W@outlook.com)
 
 ---
 
-### 🛠️ Languages & Tools
+### 🛠️ Tech Stack
 
-**Data Science & Machine Learning**  
+**Languages:** Python, SQL
+
+**ML / Data:** Scikit-learn, Pandas, NumPy, Matplotlib, Seaborn, Jupyter
+
+**Databases & Tools:** MySQL, Git, GitHub, VS Code
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Jupyter](https://img.shields.io/badge/JupyterLab-F37626?style=flat-square&logo=jupyter&logoColor=white)
-
-**Databases & Development**  
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=matplotlib&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square&logo=seaborn&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
@@ -25,17 +41,23 @@ I focus on learning through hands-on implementation — writing clean, modular P
 
 ---
 
-### 📂 Featured Repositories
+### 📂 Featured Projects
 
-- 🚀 [**Personal Portfolio**](https://soban-portfolio-seven.vercel.app/) — Modern web portfolio showcasing my engineering background, technical skills, and projects.
-- 📓 [**Ai_Ml_Learning**](https://github.com/SobanAhmad-28/Ai_Ml_Learning) — Comprehensive repository containing practical tutorial notebooks and solved worksheets from foundational Python to advanced ML algorithms.
-- 📊 [**Olist-Ecommerce-Sql-Analysis**](https://github.com/SobanAhmad-28/Olist-Ecommerce-Sql-Analysis) — In-depth exploratory data analysis on 100k+ real-world orders investigating delivery timelines, customer lifetime value, and seller metrics.
+| Project | What it does — and the result | Stack |
+|---|---|---|
+| [Credit-Wise Loan Approval](https://github.com/SobanAhmad-28/Credit-Wise-Loan-Approval) | Loan-approval classifier, tuned Random Forest — F1 93.65%, ROC-AUC 98.21%, accuracy 95.79% | Python, scikit-learn, Pandas |
+| [Olist E-commerce SQL Analysis](https://github.com/SobanAhmad-28/Olist-Ecommerce-Sql-Analysis) | SQL analysis on 112,650 order items — health_beauty top category, average review 4.09/5, 57.78% 5-star reviews | SQL, MySQL, Pandas |
+| Customer Churn Prediction — Saiket (in progress) | Churn prediction on Telco data, 7,043 rows — initial pipeline: Gradient Boosting 79.7% accuracy, ROC-AUC 0.845; rebuilding by hand, final scores after rebuild | Python, scikit-learn, Pandas |
 
 ---
 
 ### 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SobanAhmad-28&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Soban's GitHub Stats" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SobanAhmad-28&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" height="150" />
+  <img src="https://github-stats-extended.vercel.app/api?username=SobanAhmad-28&show_icons=true&theme=tokyonight&hide_border=true" alt="Soban's GitHub stats" height="150" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=SobanAhmad-28&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" alt="Top languages" height="150" />
 </p>
+
+---
+
+📫 Reach me at [SobanAhmad-W@outlook.com](mailto:SobanAhmad-W@outlook.com) or on [LinkedIn](https://www.linkedin.com/in/soban-ahmad-w/).
