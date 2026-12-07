@@ -10,11 +10,14 @@
 - 🔭 Currently: ML Intern at Saiket (30 Nov – 30 Dec 2026), rebuilding the Customer Churn model by hand
 - 🌱 Learning: Gradient Boosting, model evaluation and cross-validation
 - 🎯 Open to ML / Data internships
+- 💬 Ask me about: Python, SQL, scikit-learn pipelines and data cleaning
 - 📖 Learning in public: [Ai_Ml_Learning](https://github.com/SobanAhmad-28/Ai_Ml_Learning)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/soban-ahmad-w/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white)](https://soban-portfolio-seven.vercel.app/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:SobanAhmad-W@outlook.com)
+<p align="center">
+  <a href="https://www.linkedin.com/in/soban-ahmad-w/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://soban-portfolio-seven.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:SobanAhmad-W@outlook.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
 ---
 
@@ -48,6 +51,14 @@
 | [Credit-Wise Loan Approval](https://github.com/SobanAhmad-28/Credit-Wise-Loan-Approval) | Loan-approval classifier, tuned Random Forest — F1 93.65%, ROC-AUC 98.21%, accuracy 95.79%; DTI ratio was the most influential feature | Python, scikit-learn, Pandas |
 | [Olist E-commerce SQL Analysis](https://github.com/SobanAhmad-28/Olist-Ecommerce-Sql-Analysis) | SQL analysis on 112,650 order items — health_beauty top category, Nov 2017 highest monthly sales, average review 4.09/5 | SQL, MySQL, Pandas |
 | Customer Churn Prediction — Saiket (in progress) | Churn prediction on Telco data, 7,043 rows — initial pipeline: Gradient Boosting 79.7% accuracy, ROC-AUC 0.845; rebuilding by hand, final scores after rebuild | Python, scikit-learn, Pandas |
+
+<details>
+<summary>Also built</summary>
+
+- [Personal Portfolio](https://soban-portfolio-seven.vercel.app/) — live portfolio site with projects, skills and contact
+- [Tally Agent](https://github.com/SobanAhmad-28/Tally-Mcp) — MCP server for Tally Prime with 70 verified tools, via Tally's XML API
+
+</details>
 
 ---
 
