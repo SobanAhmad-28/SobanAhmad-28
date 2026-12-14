@@ -8,8 +8,9 @@
 
 - 🎓 2nd-year B.Tech CSE (AI/ML), Bhabha University, Bhopal — graduating 2029
 - 🔭 Currently: ML Intern at Saiket (30 Nov – 30 Dec 2026), rebuilding the Customer Churn model by hand
-- ✅ Covered: Supervised ML (incl. gradient boosting) + Unsupervised ML — clustering (K-Means, Hierarchical, DBSCAN), PCA, anomaly detection
-- 🌱 Learning: Deep Learning with PyTorch — neural networks & perceptron done (Part-1), continuing
+- ✅ **Supervised ML:** Linear/Logistic Regression, Decision Tree, Random Forest, Gradient Boosting, ensemble methods
+- ✅ **Unsupervised ML:** K-Means, Hierarchical Clustering, DBSCAN, PCA, anomaly detection (Isolation Forest, LOF)
+- 🌱 **Deep Learning (in progress):** Neural networks, perceptron, multi-layered networks, PyTorch — Part-1 done, continuing
 - 🎯 Open to ML / Data internships
 - 💬 Ask me about: Python, SQL, scikit-learn pipelines, clustering and data cleaning
 - 📖 Learning in public: [Ai_Ml_Learning](https://github.com/SobanAhmad-28/Ai_Ml_Learning)
@@ -26,9 +27,13 @@
 
 **Languages:** Python, SQL
 
-**ML / Data:** Scikit-learn, Pandas, NumPy, Matplotlib, Seaborn, Jupyter, Power BI
+**Machine Learning — Supervised:** Linear/Logistic Regression, Decision Tree, Random Forest, Gradient Boosting, ensemble methods
 
-**Currently learning:** Deep Learning (neural networks, perceptron), PyTorch
+**Machine Learning — Unsupervised:** K-Means, Hierarchical Clustering, DBSCAN, PCA, anomaly detection (Isolation Forest, LOF)
+
+**ML / Data Tools:** Scikit-learn, Pandas, NumPy, Matplotlib, Seaborn, Jupyter, Power BI
+
+**Currently learning:** Deep Learning (neural networks, perceptron, multi-layered networks), PyTorch
 
 **Databases & Tools:** MySQL, Git, GitHub, VS Code
 
