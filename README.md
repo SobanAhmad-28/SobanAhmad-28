@@ -8,14 +8,15 @@
 
 - 🎓 2nd-year B.Tech CSE (AI/ML), Bhabha University, Bhopal — graduating 2029
 - 🔭 Currently: ML Intern at Saiket (30 Nov – 30 Dec 2026), rebuilding the Customer Churn model by hand
-- 🌱 Learning: Gradient Boosting, model evaluation and cross-validation
+- ✅ Covered: Supervised ML (incl. gradient boosting) + Unsupervised ML — clustering (K-Means, Hierarchical, DBSCAN), PCA, anomaly detection
+- 🌱 Learning: Deep Learning with PyTorch — neural networks & perceptron done (Part-1), continuing
 - 🎯 Open to ML / Data internships
-- 💬 Ask me about: Python, SQL, scikit-learn pipelines and data cleaning
+- 💬 Ask me about: Python, SQL, scikit-learn pipelines, clustering and data cleaning
 - 📖 Learning in public: [Ai_Ml_Learning](https://github.com/SobanAhmad-28/Ai_Ml_Learning)
 
 <p align="center">
   <a href="https://www.linkedin.com/in/soban-ahmad-w/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://soban-portfolio-seven.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://soban-ahmad.is-a.dev/"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=workwithsoban@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
@@ -25,7 +26,9 @@
 
 **Languages:** Python, SQL
 
-**ML / Data:** Scikit-learn, Pandas, NumPy, Matplotlib, Seaborn, Jupyter
+**ML / Data:** Scikit-learn, Pandas, NumPy, Matplotlib, Seaborn, Jupyter, Power BI
+
+**Currently learning:** Deep Learning (neural networks, perceptron), PyTorch
 
 **Databases & Tools:** MySQL, Git, GitHub, VS Code
 
@@ -37,6 +40,8 @@
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=matplotlib&logoColor=white)
 ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square&logo=seaborn&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
@@ -55,7 +60,7 @@
 <details>
 <summary>Also built</summary>
 
-- [Personal Portfolio](https://soban-portfolio-seven.vercel.app/) — live portfolio site with projects, skills and contact
+- [Personal Portfolio](https://soban-ahmad.is-a.dev/) — live portfolio site with projects, skills and contact
 - [Tally Agent](https://github.com/SobanAhmad-28/Tally-Mcp) — MCP server for Tally Prime with 70 verified tools, via Tally's XML API
 
 </details>
