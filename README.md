@@ -74,7 +74,8 @@
 
 ### ✨ Highlights
 
-- ML Intern at Saiket, Nov–Dec 2026 — Customer Churn Prediction
+- ML Intern at Saiket, Nov–Dec 2026 — Customer Churn Prediction final model with [live Streamlit demo](https://soban-customer-churn-prediction.streamlit.app/)
+- Currently building SmartCart Clustering System (unsupervised learning, in progress)
 - Completed Tata iQ Forage, Oct 2026
 
 ---
