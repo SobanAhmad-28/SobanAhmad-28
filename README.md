@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Hi%2C+I%27m+Soban+Ahmad;AI%2FML+Student+%7C+Python+%7C+SQL+%7C+scikit-learn;Building+end-to-end+ML+projects" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Soban+Ahmad+%7C+Machine+Learning+Intern;Supervised+%2B+Unsupervised+ML+%7C+Learning+Deep+Learning;Python+%C2%B7+SQL+%C2%B7+Scikit-learn+%C2%B7+Power+BI;Open+to+ML+internship+opportunities" alt="Typing intro" />
 </p>
 
 # Hi, I'm Soban Ahmad
