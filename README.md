@@ -59,7 +59,7 @@
 | Project | What it does — and the result | Stack |
 |---|---|---|
 | [Credit-Wise Loan Approval](https://github.com/SobanAhmad-28/Credit-Wise-Loan-Approval) | Loan-approval classifier, tuned Random Forest — F1 93.65%, ROC-AUC 98.21%, accuracy 95.79%; DTI ratio was the most influential feature | Python, scikit-learn, Pandas |
-| [Olist E-commerce SQL Analysis](https://github.com/SobanAhmad-28/Olist-Ecommerce-Sql-Analysis) | SQL analysis on 112,650 order items — health_beauty top category, Nov 2017 highest monthly sales, average review 4.09/5 | SQL, MySQL, Pandas |
+| SmartCart Clustering System (in progress) | Customer segmentation using unsupervised learning (K-Means, Elbow Method, Silhouette Score), grouping customers by income, spending and purchase behaviour — currently building | Python, Pandas, Scikit-learn, K-Means |
 | Customer Churn Prediction — Saiket (in progress) | Churn prediction on Telco data, 7,043 rows — initial pipeline: Gradient Boosting 79.7% accuracy, ROC-AUC 0.845; rebuilding by hand, final scores after rebuild | Python, scikit-learn, Pandas |
 
 <details>
