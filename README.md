@@ -7,7 +7,7 @@
 **B.Tech CSE (AI/ML) · Bhopal, India · Python · SQL · Scikit-learn**
 
 - 🎓 2nd-year B.Tech CSE (AI/ML), Bhabha University, Bhopal — graduating 2029
-- 🔭 Currently: ML Intern at Saiket (30 Nov – 30 Dec 2026), rebuilding the Customer Churn model by hand
+- 🔭 Currently: ML Intern at Saiket (30 Nov – 30 Dec 2026), Customer Churn model final with a live demo
 - ✅ **Supervised ML:** Linear/Logistic Regression, Decision Tree, Random Forest, Gradient Boosting, ensemble methods
 - ✅ **Unsupervised ML:** K-Means, Hierarchical Clustering, DBSCAN, PCA, anomaly detection (Isolation Forest, LOF)
 - 🌱 **Deep Learning (in progress):** Neural networks, perceptron, multi-layered networks, PyTorch — Part-1 done, continuing
@@ -60,7 +60,7 @@
 |---|---|---|
 | [Credit-Wise Loan Approval](https://github.com/SobanAhmad-28/Credit-Wise-Loan-Approval) | Loan-approval classifier, tuned Random Forest — F1 93.65%, ROC-AUC 98.21%, accuracy 95.79%; DTI ratio was the most influential feature | Python, scikit-learn, Pandas |
 | SmartCart Clustering System (in progress) | Customer segmentation using unsupervised learning (K-Means, Elbow Method, Silhouette Score), grouping customers by income, spending and purchase behaviour — currently building | Python, Pandas, Scikit-learn, K-Means |
-| Customer Churn Prediction — Saiket (in progress) | Churn prediction on Telco data, 7,043 rows — initial pipeline: Gradient Boosting 79.7% accuracy, ROC-AUC 0.845; rebuilding by hand, final scores after rebuild | Python, scikit-learn, Pandas |
+| [Customer Churn Prediction — Saiket](https://github.com/SobanAhmad-28/Customer-Churn-Prediction) | Churn prediction on Telco data, 7,043 rows — final tuned Logistic Regression (threshold 0.35): accuracy 77.64%, precision 56.21%, churn recall 71.39%, F1 62.90%, ROC-AUC 0.8449 · [Live demo](https://soban-customer-churn-prediction.streamlit.app/) | Python, scikit-learn, Pandas, Streamlit |
 
 <details>
 <summary>Also built</summary>
