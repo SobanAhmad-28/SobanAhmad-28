@@ -70,23 +70,4 @@
 
 ---
 
-### 📈 GitHub Stats
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=SobanAhmad-28&show_icons=true&hide_rank=true&theme=tokyonight&hide_border=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=SobanAhmad-28&show_icons=true&hide_rank=true&theme=default&hide_border=true" />
-    <img src="https://github-stats-extended.vercel.app/api?username=SobanAhmad-28&show_icons=true&hide_rank=true&theme=tokyonight&hide_border=true" alt="Soban's GitHub stats" height="180" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SobanAhmad-28/SobanAhmad-28/output/github-contribution-grid-snake-dark.svg" />
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/SobanAhmad-28/SobanAhmad-28/output/github-contribution-grid-snake.svg" />
-  </picture>
-</p>
-
----
-
 📫 Reach me at [workwithsoban@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=workwithsoban@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/soban-ahmad-w/).
