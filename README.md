@@ -6,7 +6,7 @@
 
 **2nd-year B.Tech CSE (AI/ML), Bhabha University, Bhopal ('29) — I build end-to-end ML projects in Python, SQL and scikit-learn.**
 
-- 🔭 ML Intern at Saiket (30 Nov – 30 Dec 2026) — Customer Churn Prediction, final model with a live demo
+- 🔭 Ex-ML Intern @ Saiket Systems (Nov–Dec 2026), internship completed — Customer Churn Prediction with a live demo
 - 🎯 Open to ML internships
 - 💬 Ask me about: Python, SQL, scikit-learn pipelines, clustering and data cleaning
 - 📖 Learning in public: [Ai_Ml_Learning](https://github.com/SobanAhmad-28/Ai_Ml_Learning)
@@ -24,12 +24,13 @@
 | Project | What it does — and the result | Stack |
 |---|---|---|
 | [Customer Churn Prediction — Saiket](https://github.com/SobanAhmad-28/Customer-Churn-Prediction) | Churn prediction on Telco data, 7,043 rows — final tuned Logistic Regression (threshold 0.35): accuracy 77.64%, precision 56.21%, churn recall 71.39%, F1 62.90%, ROC-AUC 0.8449 · [Live demo](https://soban-customer-churn-prediction.streamlit.app/) | Python, scikit-learn, Pandas, Streamlit |
+| [NYC Airbnb Room-Type Classification](https://github.com/SobanAhmad-28/NYC-Airbnb-Room-Type-Classification) | Multiclass classification on 48,895 listings, imbalanced target (Shared room only 2.4%) — Optuna-tuned Random Forest: held-out macro F1 0.7625 vs 0.228 dummy baseline, accuracy 86.35% · [Live demo](https://nyc-airbnb-room-type-classifier.streamlit.app/) | Python, scikit-learn, Optuna, Streamlit |
 | [Credit-Wise Loan Approval](https://github.com/SobanAhmad-28/Credit-Wise-Loan-Approval) | Loan-approval classifier, tuned Random Forest — F1 93.65%, ROC-AUC 98.21%, accuracy 95.79% on a 190-case hold-out set; DTI ratio was the most influential feature | Python, scikit-learn, Pandas |
-| [SmartCart Clustering System](https://github.com/SobanAhmad-28/SmartCart-Clustering-System) | Customer segmentation on 2,240 customers — StandardScaler + PCA + K-Means (k=4), silhouette score 0.3984; four segments from Budget Solo to Premium Partner | Python, Pandas, scikit-learn |
 
 <details>
 <summary>Also built</summary>
 
+- [SmartCart Clustering System](https://github.com/SobanAhmad-28/SmartCart-Clustering-System) — customer segmentation on 2,240 customers, StandardScaler + PCA + K-Means (k=4), silhouette score 0.3984
 - [Olist E-commerce SQL Analysis](https://github.com/SobanAhmad-28/Olist-Ecommerce-Sql-Analysis) — SQL analysis on 112,650 order items: health_beauty top category, Nov 2017 highest monthly sales, average review 4.09/5
 - [Personal Portfolio](https://soban-ahmad.is-a.dev/) — live portfolio site with projects, skills and contact
 - [Tally Agent](https://github.com/SobanAhmad-28/Tally-Mcp) — MCP server for Tally Prime with 70 verified tools, via Tally's XML API
@@ -42,8 +43,8 @@
 
 ### ✨ Highlights
 
-- ML Intern at Saiket, Nov–Dec 2026 — Customer Churn Prediction final model with [live Streamlit demo](https://soban-customer-churn-prediction.streamlit.app/)
-- Built SmartCart Clustering System — K-Means customer segmentation, silhouette score 0.3984
+- Ex-ML Intern @ Saiket Systems, Nov–Dec 2026, internship completed — Customer Churn Prediction with [live Streamlit demo](https://soban-customer-churn-prediction.streamlit.app/)
+- Built NYC Airbnb Room-Type Classification — Optuna-tuned Random Forest, held-out macro F1 0.7625, [live demo](https://nyc-airbnb-room-type-classifier.streamlit.app/)
 - Completed Tata iQ Forage, Oct 2026
 
 ---
@@ -52,7 +53,7 @@
 
 **Hands-on, shipped in projects:** Python, SQL, scikit-learn, Pandas, NumPy, Matplotlib, Seaborn, MySQL, Git, Streamlit
 
-**Supervised ML:** Linear/Logistic Regression, Decision Tree, Random Forest, Gradient Boosting, ensemble methods (Credit-Wise, Churn)
+**Supervised ML:** Linear/Logistic Regression, Decision Tree, Random Forest, Gradient Boosting, ensemble methods (Churn, NYC Airbnb, Credit-Wise)
 
 **Unsupervised ML:** K-Means, Hierarchical Clustering, DBSCAN, PCA, anomaly detection (SmartCart)
 
